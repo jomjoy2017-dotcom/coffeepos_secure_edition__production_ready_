@@ -1,0 +1,20 @@
+@import url('https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;500;700&display=swap');
+body { font-family: 'Sarabun', sans-serif; background-color: #f4f6f9; color: #333; }
+.card { border: none; border-radius: 12px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); transition: 0.3s; }
+.card:hover { transform: translateY(-3px); box-shadow: 0 6px 12px rgba(0,0,0,0.15); }
+.product-img { height: 150px; object-fit: cover; border-top-left-radius: 12px; border-top-right-radius: 12px; width: 100%; }
+.btn-primary { background-color: #6f4e37; border-color: #6f4e37; }
+.btn-primary:hover { background-color: #5a3d2b; border-color: #5a3d2b; }
+.sidebar { height: 100vh; background: #fff; padding: 20px; box-shadow: 2px 0 5px rgba(0,0,0,0.05); }
+.cart-panel { background: #fff; padding: 20px; border-radius: 12px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); position: sticky; top: 20px; }
+.barcode { height: 50px; width: 100%; max-width: 150px; }
+#receipt-print { padding: 20px; background: white; }
+
+@media (max-width: 768px) {
+    .sidebar { width: 100% !important; height: auto; }
+    .w-md-25 { width: 100% !important; }
+    .w-md-75 { width: 100% !important; }
+    .cart-panel { position: static; }
+}
+
+.table-responsive { overflow-x: auto; -webkit-overflow-scrolling: touch; }

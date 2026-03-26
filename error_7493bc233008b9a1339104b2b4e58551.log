@@ -1,0 +1,12 @@
+[26-Mar-2026 04:56:24 Europe/Berlin] PHP Warning:  ini_set(): Session ini settings cannot be changed when a session is active in C:\xampp\htdocs\coffeepos_secure_edition__production_ready_\config.php on line 7
+[26-Mar-2026 04:56:24 Europe/Berlin] PHP Warning:  ini_set(): Session ini settings cannot be changed when a session is active in C:\xampp\htdocs\coffeepos_secure_edition__production_ready_\config.php on line 8
+[26-Mar-2026 04:56:24 Europe/Berlin] PHP Warning:  ini_set(): Session ini settings cannot be changed when a session is active in C:\xampp\htdocs\coffeepos_secure_edition__production_ready_\config.php on line 9
+[26-Mar-2026 04:56:24 Europe/Berlin] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in C:\xampp\htdocs\coffeepos_secure_edition__production_ready_\config.php on line 13
+[26-Mar-2026 04:59:56 Europe/Berlin] PHP Warning:  ini_set(): Session ini settings cannot be changed when a session is active in C:\xampp\htdocs\coffeepos_secure_edition__production_ready_\config.php on line 7
+[26-Mar-2026 04:59:56 Europe/Berlin] PHP Warning:  ini_set(): Session ini settings cannot be changed when a session is active in C:\xampp\htdocs\coffeepos_secure_edition__production_ready_\config.php on line 8
+[26-Mar-2026 04:59:56 Europe/Berlin] PHP Warning:  ini_set(): Session ini settings cannot be changed when a session is active in C:\xampp\htdocs\coffeepos_secure_edition__production_ready_\config.php on line 9
+[26-Mar-2026 04:59:56 Europe/Berlin] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in C:\xampp\htdocs\coffeepos_secure_edition__production_ready_\config.php on line 13
+[26-Mar-2026 05:01:45 Europe/Berlin] PHP Warning:  ini_set(): Session ini settings cannot be changed when a session is active in C:\xampp\htdocs\coffeepos_secure_edition__production_ready_\config.php on line 7
+[26-Mar-2026 05:01:45 Europe/Berlin] PHP Warning:  ini_set(): Session ini settings cannot be changed when a session is active in C:\xampp\htdocs\coffeepos_secure_edition__production_ready_\config.php on line 8
+[26-Mar-2026 05:01:45 Europe/Berlin] PHP Warning:  ini_set(): Session ini settings cannot be changed when a session is active in C:\xampp\htdocs\coffeepos_secure_edition__production_ready_\config.php on line 9
+[26-Mar-2026 05:01:45 Europe/Berlin] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in C:\xampp\htdocs\coffeepos_secure_edition__production_ready_\config.php on line 13
